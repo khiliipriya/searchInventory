@@ -7,6 +7,7 @@ import com.search.service.inventory.service.AuthService;
 import jakarta.validation.Valid;
 
 @RestController
+//?gfx
 @RequestMapping("/auth")
 public class AuthController {
 
